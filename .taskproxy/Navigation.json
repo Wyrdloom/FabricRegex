@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Fabric Regex",
+    "icon": "magnifying-glass|bordered",
+    "url": "/6b836275-f97b-46a2-bf06-85c1219b5401",
+    "children": null
+  },
+  {
+    "name": "Publish",
+    "icon": "package",
+    "url": "/be855854-27a2-488b-ade9-e6ce6c1afee5",
+    "children": null
+  }
+]
