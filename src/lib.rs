@@ -1,6 +1,6 @@
 //! Fabric's own regular expressions: a backtracking matcher over chars, reading patterns as .NET reads them (Proxy
 //! Terminal's -match, -replace, -split, [regex] and Select-String, as PowerShell's are .NET's) or as Oniguruma reads
-//! them (Sublime Text's syntax definitions, which Fabric Highlight runs): escapes, classes (.NET's subtraction,
+//! them (Sublime Text's syntax definitions, which Fabric Highlighter runs): escapes, classes (.NET's subtraction,
 //! Oniguruma's POSIX brackets, nested classes and `&&`), named groups, lookahead and lookbehind of any length, atomic
 //! groups, possessive and lazy quantifiers, backreferences and inline options, and .NET's replacement syntax. A step
 //! budget stops a pattern that would backtrack without end.

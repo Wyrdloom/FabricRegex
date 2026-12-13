@@ -1,6 +1,6 @@
 [package]
 name = "fabric_regex"
-version = "0.1.0"
+version = "0.1.1"
 license = "MIT OR Apache-2.0"
 edition = "2024"
 description = "Fabric's own regular expressions: a backtracking matcher reading .NET's or Oniguruma's syntax, with lookaround, backreferences and a step budget."
